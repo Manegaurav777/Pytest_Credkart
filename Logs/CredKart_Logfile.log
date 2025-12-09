@@ -1,0 +1,60 @@
+2025-01-22 14:23:35,781 - INFO - Test_User_Profile - test_UserRegistration_001 - test_UserRegistration_001 is started
+2025-01-22 14:23:35,782 - INFO - Test_User_Profile - test_UserRegistration_001 -  Opening Browser
+2025-01-22 14:23:36,386 - INFO - Test_User_Profile - test_UserRegistration_001 - Going to Url-->https://automation.credence.in/register
+2025-01-22 14:23:36,455 - INFO - Test_User_Profile - test_UserRegistration_001 - Entering the name
+2025-01-22 14:23:36,614 - INFO - Test_User_Profile - test_UserRegistration_001 - Entering the Email-->lwyf@gmail.com
+2025-01-22 14:23:36,711 - INFO - Test_User_Profile - test_UserRegistration_001 - Entering the password
+2025-01-22 14:23:36,811 - INFO - Test_User_Profile - test_UserRegistration_001 - Entering the confirm password
+2025-01-22 14:23:37,529 - INFO - Test_User_Profile - test_UserRegistration_001 - Clicking on Register Button
+2025-01-22 14:23:37,546 - INFO - Test_User_Profile - test_UserRegistration_001 - test_UserRegistration_001 is pass
+2025-01-22 14:23:37,787 - INFO - Test_User_Profile - test_UserRegistration_001 - test_UserRegistration_001 is completed
+2025-01-22 14:27:58,695 - INFO - Test_User_Profile - test_UserRegistration_001 - test_UserRegistration_001 is started
+2025-01-22 14:27:58,696 - INFO - Test_User_Profile - test_UserRegistration_001 -  Opening Browser
+2025-01-22 14:27:59,334 - INFO - Test_User_Profile - test_UserRegistration_001 - Going to Url-->https://automation.credence.in/register
+2025-01-22 14:27:59,414 - INFO - Test_User_Profile - test_UserRegistration_001 - Entering the name
+2025-01-22 14:27:59,564 - INFO - Test_User_Profile - test_UserRegistration_001 - Entering the Email-->rwzu@gmail.com
+2025-01-22 14:27:59,667 - INFO - Test_User_Profile - test_UserRegistration_001 - Entering the password
+2025-01-22 14:27:59,752 - INFO - Test_User_Profile - test_UserRegistration_001 - Entering the confirm password
+2025-01-22 14:28:00,373 - INFO - Test_User_Profile - test_UserRegistration_001 - Clicking on Register Button
+2025-01-22 14:28:00,544 - INFO - Test_User_Profile - test_UserRegistration_001 - test_UserRegistration_001 is pass
+2025-01-22 14:28:00,855 - INFO - Test_User_Profile - test_UserRegistration_001 - test_UserRegistration_001 is completed
+2025-01-22 14:30:57,842 - INFO - Test_User_Profile - test_UserRegistration_001 - test_UserRegistration_001 is started
+2025-01-22 14:30:57,842 - INFO - Test_User_Profile - test_UserRegistration_001 -  Opening Browser
+2025-01-22 14:30:58,400 - INFO - Test_User_Profile - test_UserRegistration_001 - Going to Url-->https://automation.credence.in/register
+2025-01-22 14:30:58,484 - INFO - Test_User_Profile - test_UserRegistration_001 - Entering the name
+2025-01-22 14:30:58,643 - INFO - Test_User_Profile - test_UserRegistration_001 - Entering the Email-->fkxi@gmail.com
+2025-01-22 14:30:58,739 - INFO - Test_User_Profile - test_UserRegistration_001 - Entering the password
+2025-01-22 14:30:58,807 - INFO - Test_User_Profile - test_UserRegistration_001 - Entering the confirm password
+2025-01-22 14:30:59,631 - INFO - Test_User_Profile - test_UserRegistration_001 - Clicking on Register Button
+2025-01-22 14:30:59,639 - INFO - Test_User_Profile - test_UserRegistration_001 - test_UserRegistration_001 is pass
+2025-01-22 14:30:59,923 - INFO - Test_User_Profile - test_UserRegistration_001 - test_UserRegistration_001 is completed
+2025-01-22 15:56:43,983 - INFO - Test_User_Profile - test_UserRegistration_001 - test_UserRegistration_001 is started
+2025-01-22 15:56:43,983 - INFO - Test_User_Profile - test_UserRegistration_001 -  Opening Browser
+2025-01-22 15:56:44,656 - INFO - Test_User_Profile - test_UserRegistration_001 - Going to Url-->https://automation.credence.in/register
+2025-01-22 15:56:44,796 - INFO - Test_User_Profile - test_UserRegistration_001 - Entering the name
+2025-01-22 15:56:44,927 - INFO - Test_User_Profile - test_UserRegistration_001 - Entering the Email-->xjxk@gmail.com
+2025-01-22 15:56:45,007 - INFO - Test_User_Profile - test_UserRegistration_001 - Entering the password
+2025-01-22 15:56:45,107 - INFO - Test_User_Profile - test_UserRegistration_001 - Entering the confirm password
+2025-01-22 15:56:45,965 - INFO - Test_User_Profile - test_UserRegistration_001 - Clicking on Register Button
+2025-01-22 15:56:45,986 - INFO - Test_User_Profile - test_UserRegistration_001 - test_UserRegistration_001 is pass
+2025-01-22 15:56:46,241 - INFO - Test_User_Profile - test_UserRegistration_001 - test_UserRegistration_001 is completed
+2025-01-22 16:02:31,575 - INFO - Test_User_Profile - test_UserRegistration_001 - test_UserRegistration_001 is started
+2025-01-22 16:02:31,575 - INFO - Test_User_Profile - test_UserRegistration_001 -  Opening Browser
+2025-01-22 16:02:32,240 - INFO - Test_User_Profile - test_UserRegistration_001 - Going to Url-->https://automation.credence.in/register
+2025-01-22 16:02:32,349 - INFO - Test_User_Profile - test_UserRegistration_001 - Entering the name
+2025-01-22 16:02:32,474 - INFO - Test_User_Profile - test_UserRegistration_001 - Entering the Email-->nnnm@gmail.com
+2025-01-22 16:02:32,559 - INFO - Test_User_Profile - test_UserRegistration_001 - Entering the password
+2025-01-22 16:02:32,659 - INFO - Test_User_Profile - test_UserRegistration_001 - Entering the confirm password
+2025-01-22 16:02:33,510 - INFO - Test_User_Profile - test_UserRegistration_001 - Clicking on Register Button
+2025-01-22 16:02:33,526 - INFO - Test_User_Profile - test_UserRegistration_001 - test_UserRegistration_001 is pass
+2025-01-22 16:02:33,793 - INFO - Test_User_Profile - test_UserRegistration_001 - test_UserRegistration_001 is completed
+2025-01-22 16:14:53,690 - INFO - Test_User_Profile - test_UserRegistration_001 - test_UserRegistration_001 is started
+2025-01-22 16:14:53,690 - INFO - Test_User_Profile - test_UserRegistration_001 -  Opening Browser
+2025-01-22 16:14:54,383 - INFO - Test_User_Profile - test_UserRegistration_001 - Going to Url-->https://automation.credence.in/register
+2025-01-22 16:14:54,508 - INFO - Test_User_Profile - test_UserRegistration_001 - Entering the name
+2025-01-22 16:14:54,629 - INFO - Test_User_Profile - test_UserRegistration_001 - Entering the Email-->ikwh@ymail.com
+2025-01-22 16:14:54,734 - INFO - Test_User_Profile - test_UserRegistration_001 - Entering the password
+2025-01-22 16:14:54,818 - INFO - Test_User_Profile - test_UserRegistration_001 - Entering the confirm password
+2025-01-22 16:14:55,633 - INFO - Test_User_Profile - test_UserRegistration_001 - Clicking on Register Button
+2025-01-22 16:14:55,665 - INFO - Test_User_Profile - test_UserRegistration_001 - test_UserRegistration_001 is pass
+2025-01-22 16:14:55,876 - INFO - Test_User_Profile - test_UserRegistration_001 - test_UserRegistration_001 is completed
